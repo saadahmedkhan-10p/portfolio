@@ -8,6 +8,6 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/saad-ahmed-khan-661bbb3a/",
   experience: "10+",
   summary:
-    "I work at the intersection of quality engineering, automation and product delivery. Over more than a decade, I’ve helped teams make complex software more dependable — from fintech and logistics platforms to enterprise applications.",
+    "I work at the intersection of quality engineering, automation, and product delivery — helping fintech, logistics, and enterprise teams ship dependable software.",
   cvPath: "/resume/SaadAhmedKhan_Resume_v3.pdf"
 };
